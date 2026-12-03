@@ -1,0 +1,9 @@
+{
+  "title": "圣诞树 · 极光回忆",
+  "defaultTheme": "aurora",
+  "defaultQuality": "balanced",
+  "autoFormOnStart": true,
+  "photoPickMode": "shuffle",
+  "defaultRecipient": "你",
+  "defaultMessage": "愿这个冬天，极光与星辰都如约而至。愿你的每一份回忆，都在这棵树上闪闪发光。"
+}
